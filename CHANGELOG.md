@@ -2,6 +2,9 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://www.conventionalcommits.org) for commit guidelines.
 
+
+## [1.0.25](https://github.com/Devinmarra/Localize/compare/v1.0.24...v1.0.25) (2026-12-22)
+
 ## [1.0.24](https://github.com/Stamcat/Localize/compare/v1.0.23...v1.0.24) (2026-11-16)
 
 ## [1.0.23](https://github.com/Stamcat/Localize/compare/v1.0.22...v1.0.23) (2026-11-16)
